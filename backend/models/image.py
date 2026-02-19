@@ -1,0 +1,1 @@
+﻿"""GeneratedImage domain model."""
